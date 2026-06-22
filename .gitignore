@@ -1,0 +1,12 @@
+# Source
+submission
+
+# Result
+result
+*.csv
+
+# Testcases
+testcases
+
+# Python build artifacts
+__pycache__/
